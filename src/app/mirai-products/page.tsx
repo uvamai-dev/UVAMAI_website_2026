@@ -23,6 +23,10 @@ export default function MiraiProductsPage() {
                 <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600">{product.status}</span>
                 <h2 className="mt-4 text-3xl font-semibold tracking-[-0.02em]">{product.name}</h2>
                 <p className="mt-4 text-sm leading-6 text-slate-600">{product.promise}</p>
+                <div className="mt-5 rounded-2xl bg-slate-50 p-4">
+                  <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Customer outcome</p>
+                  <p className="mt-2 text-sm font-semibold text-[#07111f]">{product.outcomes[0]}</p>
+                </div>
               </div>
             </Link>
           ))}

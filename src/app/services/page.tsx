@@ -20,6 +20,10 @@ export default function ServicesPage() {
               <p className="mt-6 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">{service.eyebrow}</p>
               <h2 className="mt-4 text-xl font-semibold">{service.title}</h2>
               <p className="mt-4 text-sm leading-6 text-slate-600">{service.summary}</p>
+              <div className="mt-5 rounded-2xl bg-white/70 p-4">
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-500">Customer outcome</p>
+                <p className="mt-2 text-sm font-semibold text-[#07111f]">{service.outcomes[0]}</p>
+              </div>
             </Link>
           ))}
         </div>

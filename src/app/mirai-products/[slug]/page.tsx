@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageHero from "@/components/enterprise/PageHero";
 import PublicShell from "@/components/enterprise/PublicShell";
+import StoryOutcomeSections from "@/components/enterprise/StoryOutcomeSections";
 import MiraiProductObject from "@/components/mirai/MiraiProductObject";
 import { getMiraiProduct, miraiProducts } from "@/data/mirai";
 import { getMiraiLinks } from "@/lib/miraiLinks";
@@ -66,6 +67,31 @@ export default async function MiraiProductPage({ params }: { params: Promise<{ s
           </div>
         </div>
       </section>
+      <StoryOutcomeSections
+        scenario={product.story}
+        painPoints={product.painPoints}
+        approach={product.approach}
+        workflow={product.workflow}
+        outcomes={product.outcomes}
+        beforeAfter={product.beforeAfter}
+        trustNote={product.trustNote}
+        visual={product.visual}
+        sourceNote={product.sourceNote}
+        ctaHref={isLive ? `/mirai-products/${product.slug}/trial` : `/contact?intent=mirai-product&product=${product.slug}`}
+        ctaLabel={isLive ? "Start product trial" : "Discuss this product"}
+      />
+      {product.repo && (
+        <section className="bg-white py-14 text-[#07111f]">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <div className="rounded-[28px] border border-slate-100 bg-slate-50 p-6">
+              <p className="text-sm font-semibold text-slate-500">Product source</p>
+              <a href={product.repo} target="_blank" rel="noreferrer" className="mt-2 inline-flex text-sm font-semibold text-[#005fcc]">
+                {product.repo}
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
     </PublicShell>
   );
 }

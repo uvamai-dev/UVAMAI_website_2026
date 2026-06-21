@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageHero from "@/components/enterprise/PageHero";
 import PublicShell from "@/components/enterprise/PublicShell";
+import StoryOutcomeSections from "@/components/enterprise/StoryOutcomeSections";
 import { services } from "@/data/enterprise";
 
 export function generateStaticParams() {
@@ -19,6 +20,18 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
         eyebrow={service.eyebrow}
         title={service.title}
         summary={service.summary}
+        ctaHref={`/contact?intent=service&service=${service.slug}`}
+        ctaLabel="Discuss this service"
+      />
+      <StoryOutcomeSections
+        scenario={service.story}
+        painPoints={service.painPoints}
+        approach={service.approach}
+        workflow={service.workflow}
+        outcomes={service.outcomes}
+        beforeAfter={service.beforeAfter}
+        trustNote={service.trust}
+        visual={service.visual}
         ctaHref={`/contact?intent=service&service=${service.slug}`}
         ctaLabel="Discuss this service"
       />

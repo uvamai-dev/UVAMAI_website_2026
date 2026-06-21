@@ -29,6 +29,20 @@ export const services = [
     eyebrow: "Responsible intelligence",
     summary:
       "AI-enabled systems that help people automate work, improve decisions and govern information responsibly.",
+    story:
+      "A leadership team has data in spreadsheets, SaaS tools and inboxes, but every decision still depends on manual chasing. UVAMAI turns that scattered information into governed data flows, intelligent assistants and reviewable recommendations so people can act with confidence.",
+    painPoints: [
+      "Teams cannot trust which version of the data is current.",
+      "Reporting takes days because information is copied between tools.",
+      "AI experiments stay isolated because there is no governance path."
+    ],
+    approach:
+      "We start with the decision the customer needs to improve, then design the data foundation, automation boundaries and human review points around that outcome. The result is an intelligent platform that explains its work instead of hiding it.",
+    workflow: ["Connect trusted sources", "Structure knowledge and rules", "Generate governed insights", "Route decisions for human review"],
+    beforeAfter: {
+      before: ["Manual reports", "Disconnected data", "Unclear AI accountability"],
+      after: ["Shared operating intelligence", "Auditable recommendations", "Faster decisions with human control"]
+    },
     capabilities: [
       "AI and machine learning",
       "Knowledge assistants",
@@ -37,8 +51,9 @@ export const services = [
       "Data platforms",
       "Responsible AI adoption"
     ],
-    outcomes: ["Faster decisions", "Less manual work", "Better operational visibility"],
-    trust: "AI features are designed with consent, data boundaries, human review and auditable outputs."
+    outcomes: ["Faster decisions", "Less manual work", "Better operational visibility", "Clear AI governance"],
+    trust: "AI features are designed with consent, data boundaries, human review and auditable outputs.",
+    visual: { label: "Insight workflow", src: "/videos/ai-retail.mp4", alt: "AI data workflow animation" }
   },
   {
     slug: "digital-products",
@@ -46,6 +61,20 @@ export const services = [
     eyebrow: "From idea to platform",
     summary:
       "Secure, scalable web, mobile and SaaS products engineered for real users and long operating life.",
+    story:
+      "A growing organization has a promising product idea, but users are stuck between prototypes, manual service work and fragile integrations. UVAMAI shapes that idea into a usable platform with product thinking, secure engineering and a delivery path that can keep improving after launch.",
+    painPoints: [
+      "A prototype exists, but the path to a reliable product is unclear.",
+      "Users need one simple workflow, not another fragmented tool.",
+      "Delivery teams need reusable architecture instead of one-off fixes."
+    ],
+    approach:
+      "We map the customer journey, define the first meaningful workflow, build the platform foundation and make releases measurable. The product becomes a working operating surface rather than a static website or isolated app.",
+    workflow: ["Understand the user journey", "Prototype the core workflow", "Engineer secure foundations", "Launch and improve with evidence"],
+    beforeAfter: {
+      before: ["Ideas trapped in slides", "Manual onboarding", "Fragile integrations"],
+      after: ["Usable product journeys", "Reusable product architecture", "Clear release learning loops"]
+    },
     capabilities: [
       "SaaS engineering",
       "Application modernization",
@@ -54,8 +83,9 @@ export const services = [
       "Rapid prototyping",
       "Platform architecture"
     ],
-    outcomes: ["Launch faster", "Reduce rework", "Build reusable foundations"],
-    trust: "Products include secure defaults, validation, observability and maintainable delivery patterns."
+    outcomes: ["Launch faster", "Reduce rework", "Build reusable foundations", "Improve user adoption"],
+    trust: "Products include secure defaults, validation, observability and maintainable delivery patterns.",
+    visual: { label: "Product delivery flow", src: "/videos/uvamai-intro.mp4", alt: "Digital product workflow animation" }
   },
   {
     slug: "cloud-operations",
@@ -63,6 +93,20 @@ export const services = [
     eyebrow: "Reliable foundations",
     summary:
       "Cloud and operating foundations that keep organizations connected, observable and ready to grow.",
+    story:
+      "A business is growing, but its infrastructure is difficult to monitor, change and recover. UVAMAI creates cloud foundations that make service health visible, automate repeatable operations and give teams a calmer path from incident response to continual improvement.",
+    painPoints: [
+      "Incidents are discovered by customers before teams see them.",
+      "Deployments feel risky because environments are inconsistent.",
+      "Recovery plans exist, but they are not practiced or observable."
+    ],
+    approach:
+      "We design the cloud operating model around reliability, observability and ownership. Teams get repeatable deployment paths, clearer service signals and operating routines that keep systems ready for growth.",
+    workflow: ["Assess current operations", "Design cloud landing patterns", "Automate delivery and recovery", "Monitor service health continuously"],
+    beforeAfter: {
+      before: ["Reactive support", "Manual environment drift", "Hidden service risk"],
+      after: ["Observable systems", "Repeatable operations", "Clear ownership during change"]
+    },
     capabilities: [
       "Cloud architecture",
       "Migration planning",
@@ -71,8 +115,9 @@ export const services = [
       "Automation",
       "Service management"
     ],
-    outcomes: ["Better uptime", "Clearer operations", "Lower operational friction"],
-    trust: "Operations are designed around monitoring, recovery, change control and accountable ownership."
+    outcomes: ["Better uptime", "Clearer operations", "Lower operational friction", "Improved change confidence"],
+    trust: "Operations are designed around monitoring, recovery, change control and accountable ownership.",
+    visual: { label: "Cloud operating loop", src: "/videos/uvamai-intro.mp4", alt: "Cloud operations workflow animation" }
   },
   {
     slug: "cybersecurity-trust",
@@ -80,6 +125,20 @@ export const services = [
     eyebrow: "Trust by design",
     summary:
       "Security, privacy and governance practices built into products from the start, not added at the end.",
+    story:
+      "A customer wants to move faster with digital platforms and AI, but every new workflow raises questions about access, privacy and evidence. UVAMAI builds trust controls into the product journey so security becomes part of daily work rather than a late-stage blocker.",
+    painPoints: [
+      "Access rules are unclear across teams, tenants and roles.",
+      "Privacy expectations are not visible inside product workflows.",
+      "Security evidence is difficult to explain to customers or auditors."
+    ],
+    approach:
+      "We translate trust requirements into product behavior: role-aware interfaces, safer defaults, explicit data boundaries, reviewable AI outputs and plain-language status notes that customers can understand.",
+    workflow: ["Map sensitive workflows", "Define role and data boundaries", "Build secure-by-design controls", "Publish evidence and readiness status"],
+    beforeAfter: {
+      before: ["Security added late", "Ambiguous data access", "Hard-to-explain controls"],
+      after: ["Trust visible in workflows", "Role-aware access", "Clear security and privacy evidence"]
+    },
     capabilities: [
       "Security-by-design",
       "Identity and access",
@@ -88,8 +147,9 @@ export const services = [
       "Vulnerability response",
       "Secure AI adoption"
     ],
-    outcomes: ["Reduced risk", "Clearer governance", "Customer confidence"],
-    trust: "Claims are status-labeled as implemented, in progress, planned or customer configurable."
+    outcomes: ["Reduced risk", "Clearer governance", "Customer confidence", "Safer AI adoption"],
+    trust: "Claims are status-labeled as implemented, in progress, planned or customer configurable.",
+    visual: { label: "Trust control journey", alt: "Security and trust workflow animation" }
   },
   {
     slug: "transformation",
@@ -97,6 +157,20 @@ export const services = [
     eyebrow: "People, process, platform",
     summary:
       "Technology strategy and delivery support that aligns teams, processes and digital platforms.",
+    story:
+      "A leadership team knows it needs transformation, but competing priorities, legacy processes and unclear ownership make progress difficult. UVAMAI turns strategy into a practical journey that connects people, process and platform change around visible outcomes.",
+    painPoints: [
+      "Teams agree on the ambition but not the operating path.",
+      "Process changes do not stick because tools and habits stay fragmented.",
+      "Progress is reported as activity instead of customer or business outcomes."
+    ],
+    approach:
+      "We frame transformation as a sequence of meaningful operating stories. Each stage defines the customer outcome, the process shift, the platform change and the evidence that shows whether the change is working.",
+    workflow: ["Clarify the operating story", "Prioritize change moments", "Align process and platform", "Measure adoption and improve"],
+    beforeAfter: {
+      before: ["Competing initiatives", "Low adoption", "Activity-led reporting"],
+      after: ["Outcome-led roadmap", "Aligned teams", "Sustainable adoption rhythms"]
+    },
     capabilities: [
       "Digital strategy",
       "Operating model design",
@@ -105,8 +179,9 @@ export const services = [
       "Adoption planning",
       "Continuous improvement"
     ],
-    outcomes: ["Clearer priorities", "Aligned teams", "Sustainable adoption"],
-    trust: "Transformation work is framed around measurable outcomes and honest implementation readiness."
+    outcomes: ["Clearer priorities", "Aligned teams", "Sustainable adoption", "Better executive visibility"],
+    trust: "Transformation work is framed around measurable outcomes and honest implementation readiness.",
+    visual: { label: "Transformation roadmap", alt: "Transformation workflow animation" }
   }
 ];
 
@@ -117,7 +192,7 @@ export const industries = [
     summary:
       "Connected admissions, learning administration, communication and insight for institutions.",
     challenges: ["Disconnected student data", "Manual administration", "Parent communication gaps"],
-    products: ["MIRAI Campus", "MIRAI CRM"]
+    products: ["MIRAI Campus", "MIRAI License Manager"]
   },
   {
     slug: "growing-enterprises",
@@ -125,7 +200,7 @@ export const industries = [
     summary:
       "Practical platforms that help growing organizations standardize work without slowing momentum.",
     challenges: ["Manual operations", "Scaling systems", "Limited reporting"],
-    products: ["MIRAI Projects", "MIRAI HRMS", "MIRAI CRM"]
+    products: ["MIRAI Projects", "MIRAI HRMS", "MIRAI License Manager"]
   },
   {
     slug: "it-service-organisations",
@@ -141,7 +216,7 @@ export const industries = [
     summary:
       "Secure workflow and data foundations for care-adjacent operations and digital service delivery.",
     challenges: ["Privacy-sensitive workflows", "Fragmented tools", "Operational reporting"],
-    products: ["MIRAI Projects", "MIRAI CRM"]
+    products: ["MIRAI Hospital Management System", "MIRAI Projects", "MIRAI License Manager"]
   },
   {
     slug: "retail",
@@ -230,6 +305,18 @@ export const challengeRoutes = [
     label: "Improve customer operations",
     recommendation: "Explore MIRAI CRM and customer journey modernization.",
     href: "/mirai-products/crm"
+  },
+  {
+    key: "healthcare",
+    label: "Connect healthcare operations",
+    recommendation: "Explore the MIRAI Hospital Management System preview for patient, clinical and administrative flow.",
+    href: "/mirai-products/hospital-management-system"
+  },
+  {
+    key: "license",
+    label: "Govern product access",
+    recommendation: "Explore MIRAI License Manager for tenant entitlements and product access control.",
+    href: "/mirai-products/license-manager"
   }
 ];
 

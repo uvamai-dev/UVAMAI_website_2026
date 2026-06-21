@@ -1,6 +1,21 @@
 import PageHero from "@/components/enterprise/PageHero";
 import PublicShell from "@/components/enterprise/PublicShell";
 
+const pathways = [
+  {
+    title: "Engineering",
+    text: "Build secure, maintainable platforms across AI, SaaS, cloud and data-rich operating systems."
+  },
+  {
+    title: "Product and design",
+    text: "Turn customer complexity into clear workflows, usable interfaces and product stories people can act on."
+  },
+  {
+    title: "Consulting and delivery",
+    text: "Guide customers from business challenge to operating change with discipline, empathy and measurable outcomes."
+  }
+];
+
 export default function CareersPage() {
   return (
     <PublicShell>
@@ -13,10 +28,11 @@ export default function CareersPage() {
       />
       <section className="uv-world-band py-20 text-[#07111f]">
         <div className="mx-auto grid max-w-7xl gap-5 px-6 md:grid-cols-3 lg:px-8">
-          {["Engineering", "Product and design", "Consulting and delivery"].map((item) => (
-            <div key={item} className="uv-product-tile rounded-[32px] p-8">
-              <h2 className="text-2xl font-semibold">{item}</h2>
-              <p className="mt-4 text-sm leading-6 text-slate-600">Future hiring pathway prepared for validated openings.</p>
+          {pathways.map((item) => (
+            <div key={item.title} className="uv-product-tile rounded-[32px] p-8">
+              <h2 className="text-2xl font-semibold">{item.title}</h2>
+              <p className="mt-4 text-sm leading-6 text-slate-600">{item.text}</p>
+              <p className="mt-6 text-sm font-semibold text-[#07111f]">Register interest for future validated openings.</p>
             </div>
           ))}
         </div>

@@ -30,6 +30,7 @@ export function ServicesBand() {
               <p className="mt-6 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">{service.eyebrow}</p>
               <h3 className="mt-4 text-xl font-semibold text-[#07111f]">{service.title}</h3>
               <p className="mt-4 text-sm leading-6 text-slate-600">{service.summary}</p>
+              <p className="mt-4 text-sm font-semibold text-[#07111f]">{service.outcomes[0]}</p>
               <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#07111f]">
                 Learn more
                 <ArrowRightIcon className="h-4 w-4 transition group-hover:translate-x-1" />
@@ -55,8 +56,8 @@ export function MiraiBand() {
             Explore MIRAI
           </Link>
         </div>
-        <div className="mt-14 grid gap-7 lg:grid-cols-4">
-          {miraiProducts.slice(0, 4).map((product) => (
+        <div className="mt-14 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
+          {miraiProducts.slice(0, 6).map((product) => (
             <Link
               key={product.slug}
               href={`/mirai-products/${product.slug}`}
@@ -67,6 +68,7 @@ export function MiraiBand() {
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">{product.status}</p>
                 <h3 className="mt-3 text-2xl font-semibold">{product.name}</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-600">{product.promise}</p>
+                <p className="mt-4 text-sm font-semibold text-[#07111f]">{product.outcomes[0]}</p>
                 <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold">
                   Start product journey
                   <ArrowRightIcon className="h-4 w-4 transition group-hover:translate-x-1" />
